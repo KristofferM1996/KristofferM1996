@@ -10,6 +10,9 @@ A chess bot that learned from 5,967 of my own games. **[Play it in your browser]
 **[FPL Assistant](https://github.com/KristofferM1996/fpl-assistant)** · Python, SQL, Claude API, MCP<br>
 Forecasts points in Fantasy Premier League, finds the best transfers, and lets Claude explain why. **[Open the example page](https://kristofferm1996.github.io/fpl-assistant/)**, with nothing to install.
 
+**[Football Ratings](https://github.com/KristofferM1996/football-ratings)** · Python, SQL<br>
+How often does the underdog win? Rates every team before 50,091 international matches, and tests the ratings against two simpler methods. **[Explore the upsets](https://kristofferm1996.github.io/football-ratings/)**.
+
 **[Browser Automation Demo](https://github.com/KristofferM1996/browser-automation-demo)** · Python, Selenium<br>
 Registers people who have left their jobs, in a website without an API. It checks each row first, reads the result back, and leaves unclear cases to a person.
 
@@ -22,7 +25,7 @@ Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D offic
 **[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js<br>
 Lets several AI coding agents work in the same repository without taking each other's tasks.
 
-Play Kristoffer uses my real chess games, without the names of my opponents. FPL Assistant uses real football data. All names and data in the other projects are made up.
+Play Kristoffer uses my real chess games, without the names of my opponents. FPL Assistant and Football Ratings use real football data. All names and data in the other projects are made up.
 
 ## What I work with
 
