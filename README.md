@@ -4,16 +4,16 @@ I work in IT and build small tools that take over manual routines. I spent four 
 
 ## Projects
 
-**[Browser Automation Demo](https://github.com/KristofferM1996/browser-automation-demo)** · Python, Selenium
+**[Browser Automation Demo](https://github.com/KristofferM1996/browser-automation-demo)** · Python, Selenium<br>
 Registers people who have left their jobs, in a website without an API. It checks each row first, reads the result back, and leaves unclear cases to a person.
 
-**[PDF Mail Merge](https://github.com/KristofferM1996/pdf-mail-merge)** · Python
+**[PDF Mail Merge](https://github.com/KristofferM1996/pdf-mail-merge)** · Python<br>
 Makes email drafts with the right PDF notice for each company. It looks inside the PDF before attaching it, and never sends anything itself.
 
-**[Agent HQ](https://github.com/KristofferM1996/agent-hq)** · Node.js, three.js
+**[Agent HQ](https://github.com/KristofferM1996/agent-hq)** · Node.js, three.js<br>
 Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D office. It runs locally and sends nothing over the internet.
 
-**[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js
+**[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js<br>
 Lets several AI coding agents work in the same repository without taking each other's tasks.
 
 All names and data in the projects are made up.
