@@ -13,13 +13,13 @@ Forecasts points in Fantasy Premier League, finds the best transfers, and lets C
 **[Football Ratings](https://github.com/KristofferM1996/football-ratings)** · Python, SQL<br>
 How often does the underdog win? Rates every team before 50,091 international matches, and tests the ratings against two simpler methods. **[Explore the upsets](https://kristofferm1996.github.io/football-ratings/)**.
 
-**[Browser Automation Demo](https://github.com/KristofferM1996/browser-automation-demo)** · Python, Selenium<br>
+**[Offboarding Bot](https://github.com/KristofferM1996/offboarding-bot)** · Python, Selenium<br>
 Registers people who have left their jobs, in a website without an API. It checks each row first, reads the result back, and leaves unclear cases to a person.
 
 **[PDF Mail Merge](https://github.com/KristofferM1996/pdf-mail-merge)** · Python<br>
 Makes email drafts with the right PDF notice for each company. It looks inside the PDF before attaching it, and never sends anything itself.
 
-**[Agent HQ](https://github.com/KristofferM1996/agent-hq)** · Node.js, three.js<br>
+**[Agent Office](https://github.com/KristofferM1996/agent-office)** · Node.js, three.js<br>
 Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D office. It runs locally and sends nothing over the internet.
 
 **[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js<br>
