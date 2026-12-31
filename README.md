@@ -11,6 +11,9 @@ Elo got 506 more results right than recent form across 6,717 international match
 **[Play Kristoffer](https://github.com/KristofferM1996/play-kristoffer)** · React, TypeScript, Python<br>
 A chess bot that learned from 5,967 of my own games. **[Play it in your browser](https://kristofferm1996.github.io/play-kristoffer/)**, or guess my next move in a minute.
 
+**[Chess Review](https://github.com/KristofferM1996/chess-review)** · Python, Azure, SQL, Power BI, React<br>
+Finds the first big mistake in my lost chess games and sends it to Lichess for review. A Power BI report shows which openings cost me the most. **[Try to find the better move](https://kristofferm1996.github.io/chess-review/)**
+
 **[FPL Assistant](https://github.com/KristofferM1996/fpl-assistant)** · Python, SQL, Snowflake, Claude API, MCP<br>
 Finds the best transfers in Fantasy Premier League, and lets Claude explain why. I also tested if it pays to buy the players everyone else buys. **[Open the example page](https://kristofferm1996.github.io/fpl-assistant/)**, with nothing to install.
 
@@ -32,12 +35,12 @@ Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D offic
 **[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js<br>
 Lets several AI coding agents work in the same repository without taking each other's tasks.
 
-Play Kristoffer uses my real chess games, without the names of my opponents. FPL Assistant, FPL Reminder and Football Ratings use real football data. All names and data in the other projects are made up.
+Play Kristoffer and Chess Review use my real chess games, without the names of my opponents. FPL Assistant, FPL Reminder and Football Ratings use real football data. All names and data in the other projects are made up.
 
 ## What I work with
 
 - **At work:** Microsoft 365, Entra ID, Intune and PowerShell. Earlier also Python, SQL, VBA and Selenium.
-- **In my own projects:** Python, SQL, Snowflake, Databricks, dbt, Power Automate, Power Apps, Business Central, TypeScript, React, the Claude API, MCP, pandas, SciPy, Streamlit, pytest and GitHub Actions.
+- **In my own projects:** Python, SQL, Azure, Power BI, Snowflake, Databricks, dbt, Power Automate, Power Apps, Business Central, TypeScript, React, the Claude API, MCP, pandas, SciPy, Streamlit, pytest and GitHub Actions.
 
 I use AI coding agents every day. Each project says so, and lists what it cannot do.
 
