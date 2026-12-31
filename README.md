@@ -4,14 +4,15 @@ I work in IT and build small tools that take over manual routines. I spent four 
 
 ## Projects
 
+**[Football Ratings](https://github.com/KristofferM1996/football-ratings)** · Python, SQL, Databricks, dbt<br>
+Elo got 506 more results right than recent form across 6,717 international matches. I reproduced the analysis in Databricks and checked all 100,182 team ratings against SQLite. All 26 dbt tests passed.<br>
+**[See why Elo favoured Italy before Norway won 4–1](https://kristofferm1996.github.io/football-ratings/results.html)** · [Explore 9,678 upsets](https://kristofferm1996.github.io/football-ratings/) · [Trace the match through SQL and dbt](https://kristofferm1996.github.io/football-ratings/dbt/#milan)
+
 **[Play Kristoffer](https://github.com/KristofferM1996/play-kristoffer)** · React, TypeScript, Python<br>
 A chess bot that learned from 5,967 of my own games. **[Play it in your browser](https://kristofferm1996.github.io/play-kristoffer/)**, or guess my next move in a minute.
 
 **[FPL Assistant](https://github.com/KristofferM1996/fpl-assistant)** · Python, SQL, Claude API, MCP<br>
 Forecasts points in Fantasy Premier League, finds the best transfers, and lets Claude explain why. **[Open the example page](https://kristofferm1996.github.io/fpl-assistant/)**, with nothing to install.
-
-**[Football Ratings](https://github.com/KristofferM1996/football-ratings)** · Python, SQL<br>
-How often does the underdog win? Rates every team before 50,091 international matches, and tests the ratings against two simpler methods. **[Explore the upsets](https://kristofferm1996.github.io/football-ratings/)**.
 
 **[Offboarding Bot](https://github.com/KristofferM1996/offboarding-bot)** · Python, Selenium<br>
 Registers people who have left their jobs, in a website without an API. It checks each row first, reads the result back, and leaves unclear cases to a person.
@@ -30,7 +31,7 @@ Play Kristoffer uses my real chess games, without the names of my opponents. FPL
 ## What I work with
 
 - **At work:** Microsoft 365, Entra ID, Intune and PowerShell. Earlier also Python, SQL, VBA and Selenium.
-- **In my own projects:** Python, SQL, TypeScript, React, the Claude API, MCP, pandas, SciPy, Streamlit, pytest and GitHub Actions.
+- **In my own projects:** Python, SQL, Databricks, dbt, TypeScript, React, the Claude API, MCP, pandas, SciPy, Streamlit, pytest and GitHub Actions.
 
 I use AI coding agents every day. Each project says so, and lists what it cannot do.
 
