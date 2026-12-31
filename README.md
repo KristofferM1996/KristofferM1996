@@ -11,8 +11,8 @@ Elo got 506 more results right than recent form across 6,717 international match
 **[Play Kristoffer](https://github.com/KristofferM1996/play-kristoffer)** · React, TypeScript, Python<br>
 A chess bot that learned from 5,967 of my own games. **[Play it in your browser](https://kristofferm1996.github.io/play-kristoffer/)**, or guess my next move in a minute.
 
-**[FPL Assistant](https://github.com/KristofferM1996/fpl-assistant)** · Python, SQL, Claude API, MCP<br>
-Forecasts points in Fantasy Premier League, finds the best transfers, and lets Claude explain why. **[Open the example page](https://kristofferm1996.github.io/fpl-assistant/)**, with nothing to install.
+**[FPL Assistant](https://github.com/KristofferM1996/fpl-assistant)** · Python, SQL, Snowflake, Claude API, MCP<br>
+Finds the best transfers in Fantasy Premier League, and lets Claude explain why. I also tested if it pays to buy the players everyone else buys. **[Open the example page](https://kristofferm1996.github.io/fpl-assistant/)**, with nothing to install.
 
 **[Offboarding Bot](https://github.com/KristofferM1996/offboarding-bot)** · Python, Selenium<br>
 Registers people who have left their jobs, in a website without an API. It checks each row first, reads the result back, and leaves unclear cases to a person.
@@ -31,7 +31,7 @@ Play Kristoffer uses my real chess games, without the names of my opponents. FPL
 ## What I work with
 
 - **At work:** Microsoft 365, Entra ID, Intune and PowerShell. Earlier also Python, SQL, VBA and Selenium.
-- **In my own projects:** Python, SQL, Databricks, dbt, TypeScript, React, the Claude API, MCP, pandas, SciPy, Streamlit, pytest and GitHub Actions.
+- **In my own projects:** Python, SQL, Snowflake, Databricks, dbt, TypeScript, React, the Claude API, MCP, pandas, SciPy, Streamlit, pytest and GitHub Actions.
 
 I use AI coding agents every day. Each project says so, and lists what it cannot do.
 
