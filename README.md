@@ -4,6 +4,9 @@ I work in IT and build small tools that take over manual routines. I spent four 
 
 ## Projects
 
+**[Play Kristoffer](https://github.com/KristofferM1996/play-kristoffer)** · React, TypeScript, Python<br>
+A chess bot that learned from 5,967 of my own games. **[Play it in your browser](https://kristofferm1996.github.io/play-kristoffer/)**, or guess my next move in a minute.
+
 **[FPL Assistant](https://github.com/KristofferM1996/fpl-assistant)** · Python, SQL, Claude API, MCP<br>
 Forecasts points in Fantasy Premier League, finds the best transfers, and lets Claude explain why. **[Open the example page](https://kristofferm1996.github.io/fpl-assistant/)**, with nothing to install.
 
@@ -19,12 +22,12 @@ Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D offic
 **[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js<br>
 Lets several AI coding agents work in the same repository without taking each other's tasks.
 
-FPL Assistant uses real football data. All names and data in the other projects are made up.
+Play Kristoffer uses my real chess games, without the names of my opponents. FPL Assistant uses real football data. All names and data in the other projects are made up.
 
 ## What I work with
 
 - **At work:** Microsoft 365, Entra ID, Intune and PowerShell. Earlier also Python, SQL, VBA and Selenium.
-- **In my own projects:** Python, SQL, the Claude API, MCP, pandas, SciPy, Streamlit, pytest and GitHub Actions.
+- **In my own projects:** Python, SQL, TypeScript, React, the Claude API, MCP, pandas, SciPy, Streamlit, pytest and GitHub Actions.
 
 I use AI coding agents every day. Each project says so, and lists what it cannot do.
 
