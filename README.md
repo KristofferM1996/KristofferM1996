@@ -1,0 +1,28 @@
+# Hi, I'm Kristoffer
+
+I work in IT and build small tools that take over manual routines. I spent four years at a pension company, where I did many of the routines by hand before I automated them. One monthly job went from about three hours to 15 minutes.
+
+## Projects
+
+**[Browser Automation Demo](https://github.com/KristofferM1996/browser-automation-demo)** · Python, Selenium
+Registers people who have left their jobs, in a website without an API. It checks each row first, reads the result back, and leaves unclear cases to a person.
+
+**[PDF Mail Merge](https://github.com/KristofferM1996/pdf-mail-merge)** · Python
+Makes email drafts with the right PDF notice for each company. It looks inside the PDF before attaching it, and never sends anything itself.
+
+**[Agent HQ](https://github.com/KristofferM1996/agent-hq)** · Node.js, three.js
+Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D office. It runs locally and sends nothing over the internet.
+
+**[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js
+Lets several AI coding agents work in the same repository without taking each other's tasks.
+
+All names and data in the projects are made up.
+
+## What I work with
+
+- **At work:** Microsoft 365, Entra ID, Intune and PowerShell. Earlier also Python, SQL, VBA and Selenium.
+- **In my own projects:** Python, pandas, SciPy, Streamlit, pytest and GitHub Actions.
+
+I use AI coding agents every day. Each project says so, and lists what it cannot do.
+
+Outside work I follow Arsenal, tennis and chess, and play Fantasy Premier League.
