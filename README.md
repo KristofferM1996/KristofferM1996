@@ -32,7 +32,8 @@ Sends orders from a made-up chess shop to a real Business Central trial. It look
 **[Try to break it in your browser](https://kristofferm1996.github.io/order-sync/)**
 
 **[Offboarding Bot](https://github.com/KristofferM1996/offboarding-bot)** · Python, Selenium<br>
-Registers people who have left their jobs, in a website without an API. It checks each row first, reads the result back, and leaves unclear cases to a person.
+Registers people who have left their jobs, in a website without an API. It checks each row first, reads the result back, and leaves unclear cases to a person.<br>
+**[Try to fool the bot in your browser](https://kristofferm1996.github.io/offboarding-bot/)**
 
 **[PDF Mail Merge](https://github.com/KristofferM1996/pdf-mail-merge)** · Python<br>
 Makes email drafts with the right PDF notice for each company. It looks inside the PDF before attaching it, and never sends anything itself.
