@@ -25,7 +25,8 @@ Finds the first big mistake in my lost chess games and sends it to Lichess for r
 Finds the best transfers in Fantasy Premier League, and lets Claude explain why. I also tested if it pays to buy the players everyone else buys. **[Open the example page](https://kristofferm1996.github.io/fpl-assistant/)**, with nothing to install.
 
 **[FPL Reminder](https://github.com/KristofferM1996/fpl-reminder)** · Power Automate, Power Apps<br>
-Emails me before every Fantasy Premier League deadline and tells me who in my team is injured. A small phone app shows the same.
+Emails me before every Fantasy Premier League deadline and tells me who in my team is injured. A small phone app shows the same.<br>
+**[Injure a player in your browser](https://kristofferm1996.github.io/fpl-reminder/)**
 
 **[Order Sync](https://github.com/KristofferM1996/order-sync)** · Python, Dynamics 365 Business Central<br>
 Sends orders from a made-up chess shop to a real Business Central trial. It looks for an order before sending it, so a lost answer does not make two orders, and compares the systems afterwards.<br>
