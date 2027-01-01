@@ -4,6 +4,9 @@ I work in IT and build small tools that take over manual routines. I spent four 
 
 ## Projects
 
+**[Portfolio Watch](https://github.com/KristofferM1996/portfolio-watch)** · Python, AWS, Jira, Confluence, Microsoft Fabric<br>
+Checks my ten other projects every morning. One failure becomes one Jira issue, which closes itself when the failure is fixed, even if Jira loses an answer on the way.
+
 **[Football Ratings](https://github.com/KristofferM1996/football-ratings)** · Python, SQL, Databricks, dbt<br>
 Elo got 506 more results right than recent form across 6,717 international matches. I reproduced the analysis in Databricks and checked all 100,182 team ratings against SQLite. All 26 dbt tests passed.<br>
 **[See why Elo favoured Italy before Norway won 4–1](https://kristofferm1996.github.io/football-ratings/results.html)** · [Explore 9,678 upsets](https://kristofferm1996.github.io/football-ratings/) · [Trace the match through SQL and dbt](https://kristofferm1996.github.io/football-ratings/dbt/#milan)
@@ -35,12 +38,12 @@ Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D offic
 **[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js<br>
 Lets several AI coding agents work in the same repository without taking each other's tasks.
 
-Play Kristoffer and Chess Review use my real chess games, without the names of my opponents. FPL Assistant, FPL Reminder and Football Ratings use real football data. All names and data in the other projects are made up.
+Play Kristoffer and Chess Review use my real chess games, without the names of my opponents. FPL Assistant, FPL Reminder and Football Ratings use real football data. Portfolio Watch checks my real projects, and its sample report is marked as demo data. All names and data in the other projects are made up.
 
 ## What I work with
 
 - **At work:** Microsoft 365, Entra ID, Intune and PowerShell. Earlier also Python, SQL, VBA and Selenium.
-- **In my own projects:** Python, SQL, Azure, Power BI, Snowflake, Databricks, dbt, Power Automate, Power Apps, Business Central, TypeScript, React, the Claude API, MCP, pandas, SciPy, Streamlit, pytest and GitHub Actions.
+- **In my own projects:** Python, SQL, AWS, Azure, Power BI, Microsoft Fabric, Snowflake, Databricks, dbt, Power Automate, Power Apps, Business Central, Jira, Confluence, TypeScript, React, the Claude API, MCP, pandas, SciPy, Streamlit, pytest and GitHub Actions.
 
 I use AI coding agents every day. Each project says so, and lists what it cannot do.
 
