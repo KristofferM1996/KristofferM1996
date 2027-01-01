@@ -45,7 +45,8 @@ Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D offic
 **[Open the demo and answer a request](https://kristofferm1996.github.io/agent-office/)**
 
 **[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js<br>
-Lets several AI coding agents work in the same repository without taking each other's tasks.
+Lets several AI coding agents work in the same repository without taking each other's tasks.<br>
+**[Watch three agents share a project in your browser](https://kristofferm1996.github.io/agent-task-board/)**
 
 Play Kristoffer and Chess Review use my real chess games, without the names of my opponents. FPL Assistant, FPL Reminder and Football Ratings use real football data. Portfolio Watch checks my real projects, and its sample report is marked as demo data. Should You Hire Kristoffer? uses real job ads from NAV, shown only as totals. All names and data in the other projects are made up.
 
