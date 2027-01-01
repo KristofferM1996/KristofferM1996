@@ -27,7 +27,8 @@ Finds the best transfers in Fantasy Premier League, and lets Claude explain why.
 Emails me before every Fantasy Premier League deadline and tells me who in my team is injured. A small phone app shows the same.
 
 **[Order Sync](https://github.com/KristofferM1996/order-sync)** · Python, Dynamics 365 Business Central<br>
-Sends orders from a made-up chess shop to a real Business Central trial. It finds orders that are missing or have the wrong amount, and never sends the same order twice.
+Sends orders from a made-up chess shop to a real Business Central trial. It looks for an order before sending it, so a lost answer does not make two orders, and compares the systems afterwards.<br>
+**[Try to break it in your browser](https://kristofferm1996.github.io/order-sync/)**
 
 **[Offboarding Bot](https://github.com/KristofferM1996/offboarding-bot)** · Python, Selenium<br>
 Registers people who have left their jobs, in a website without an API. It checks each row first, reads the result back, and leaves unclear cases to a person.
