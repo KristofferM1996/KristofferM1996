@@ -36,7 +36,8 @@ Registers people who have left their jobs, in a website without an API: 1,000 in
 **[Watch it run, then try to fool it](https://kristofferm1996.github.io/offboarding-bot/)**
 
 **[PDF Mail Merge](https://github.com/KristofferM1996/pdf-mail-merge)** · Python<br>
-Makes email drafts with the right PDF notice for each company. It looks inside the PDF before attaching it, and never sends anything itself.
+Makes 1,000 email drafts in about two seconds, each with the PDF notice for the right company. It looks inside the PDF before attaching it, and never sends anything itself.<br>
+**[Make 1,000 drafts in your browser](https://kristofferm1996.github.io/pdf-mail-merge/)**
 
 **[Agent Office](https://github.com/KristofferM1996/agent-office)** · Node.js, three.js<br>
 Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D office. It runs locally and sends nothing over the internet.<br>
