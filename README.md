@@ -8,7 +8,7 @@ I work in IT and build small tools that take over manual routines. I spent four 
 Paste a job ad and see which requirements I have used at work, which I have used in my own projects, and which I have not shown. Claude reads the ad, and code checks every quote and source. **[Try it with a job ad](https://hire-web-dbgxgxm4la-ew.a.run.app/)**
 
 **[Portfolio Watch](https://github.com/KristofferM1996/portfolio-watch)** · Python, AWS, Jira, Confluence, Microsoft Fabric<br>
-Checks ten of my other projects every morning. One failure becomes one Jira issue, which closes itself when the failure is fixed, even if Jira loses an answer on the way.<br>
+Checks my eleven other projects every morning. One failure becomes one Jira issue, which closes itself when the failure is fixed, even if Jira loses an answer on the way.<br>
 **[Break one of my projects in your browser](https://kristofferm1996.github.io/portfolio-watch/)**
 
 **[Football Ratings](https://github.com/KristofferM1996/football-ratings)** · Python, SQL, Databricks, dbt<br>
