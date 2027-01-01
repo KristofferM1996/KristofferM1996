@@ -36,7 +36,8 @@ Registers people who have left their jobs, in a website without an API. It check
 Makes email drafts with the right PDF notice for each company. It looks inside the PDF before attaching it, and never sends anything itself.
 
 **[Agent Office](https://github.com/KristofferM1996/agent-office)** · Node.js, three.js<br>
-Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D office. It runs locally and sends nothing over the internet.
+Shows what Claude Code, Codex and Antigravity are doing, as people in a 3D office. It runs locally and sends nothing over the internet.<br>
+**[Open the demo and answer a request](https://kristofferm1996.github.io/agent-office/)**
 
 **[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js<br>
 Lets several AI coding agents work in the same repository without taking each other's tasks.
