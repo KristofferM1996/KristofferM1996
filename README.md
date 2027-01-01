@@ -4,8 +4,8 @@ I work in IT and build small tools that take over manual routines. I spent four 
 
 ## Projects
 
-**[Should You Hire Kristoffer?](https://github.com/KristofferM1996/hire-kristoffer)** · Python, FastAPI, LangGraph, React, Google Cloud, Terraform<br>
-Paste a job ad and see which requirements I have used at work, which I have used in my own projects, and which I have not shown. Fixed rules decide, not a language model. **[Try it with a job ad](https://hire-web-dbgxgxm4la-ew.a.run.app/)**
+**[Should You Hire Kristoffer?](https://github.com/KristofferM1996/hire-kristoffer)** · Python, Claude API, FastAPI, React, Google Cloud, Terraform<br>
+Paste a job ad and see which requirements I have used at work, which I have used in my own projects, and which I have not shown. Claude reads the ad, and code checks every quote and source. **[Try it with a job ad](https://hire-web-dbgxgxm4la-ew.a.run.app/)**
 
 **[Portfolio Watch](https://github.com/KristofferM1996/portfolio-watch)** · Python, AWS, Jira, Confluence, Microsoft Fabric<br>
 Checks ten of my other projects every morning. One failure becomes one Jira issue, which closes itself when the failure is fixed, even if Jira loses an answer on the way.
