@@ -2,6 +2,8 @@
 
 I work in IT and build small tools that take over manual routines. I spent four years at a pension company, where I did many of the routines by hand before I automated them. One monthly job went from about three hours to 15 minutes.
 
+**Contact:** [kristoffer-m1996@hotmail.no](mailto:kristoffer-m1996@hotmail.no)
+
 ## Projects
 
 **[Should You Hire Kristoffer?](https://github.com/KristofferM1996/hire-kristoffer)** · Python, Claude API, FastAPI, React, Google Cloud, Terraform<br>
@@ -11,7 +13,7 @@ Paste a job ad and see which requirements I have used at work, which I have used
 Finds the first big mistake in my lost chess games and sends it to Lichess for review. A Power BI report shows which openings cost me the most. **[Try to find the better move](https://kristofferm1996.github.io/chess-review/)**
 
 **[Football Ratings](https://github.com/KristofferM1996/football-ratings)** · Python, SQL, Databricks, dbt<br>
-Elo got 506 more results right than recent form across 6,717 international matches. I reproduced the analysis in Databricks and checked all 100,182 team ratings against SQLite. All 26 dbt tests passed.<br>
+Elo got 506 more results right than recent form across 6,717 international matches. I reproduced the analysis in Databricks and checked all 100,182 team ratings against SQLite. All 27 dbt tests passed.<br>
 **[See why Elo favoured Italy before Norway won 4–1](https://kristofferm1996.github.io/football-ratings/results.html)** · [Explore 9,678 upsets](https://kristofferm1996.github.io/football-ratings/) · [Trace the match through SQL and dbt](https://kristofferm1996.github.io/football-ratings/dbt/#milan)
 
 **[Play Kristoffer](https://github.com/KristofferM1996/play-kristoffer)** · React, TypeScript, Python<br>
@@ -41,7 +43,7 @@ Emails me before every Fantasy Premier League deadline and tells me who in my te
 **[Injure a player in your browser](https://kristofferm1996.github.io/fpl-reminder/)**
 
 **[PDF Mail Merge](https://github.com/KristofferM1996/pdf-mail-merge)** · Python<br>
-Makes 1,000 email drafts in about two seconds, each with the PDF notice for the right company. It looks inside the PDF before attaching it, and never sends anything itself.<br>
+Makes 1,000 email drafts in about a second and a half, each with the PDF notice for the right company. It looks inside the PDF before attaching it, and never sends anything itself.<br>
 **[Make 1,000 drafts in your browser](https://kristofferm1996.github.io/pdf-mail-merge/)**
 
 **[Agent Task Board](https://github.com/KristofferM1996/agent-task-board)** · Node.js<br>
