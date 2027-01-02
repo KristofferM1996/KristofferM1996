@@ -33,7 +33,7 @@ Sends orders from a made-up chess shop to a real Business Central trial. It look
 **[Try to break it in your browser](https://kristofferm1996.github.io/order-sync/)**
 
 **[Offboarding Bot](https://github.com/KristofferM1996/offboarding-bot)** · Python, Selenium<br>
-Registers people who have left their jobs, in a website without an API: 1,000 in two and a half minutes on a demo website, with eight browsers that share the list. It checks each row first, reads the result back, and leaves unclear cases to a person.<br>
+Registers people who have left their jobs, in a website without an API: 1,000 in just over three minutes on a demo website, with eight browsers that share the list. It checks each row first, reads the result back, and leaves unclear cases to a person.<br>
 **[Watch it run, then try to fool it](https://kristofferm1996.github.io/offboarding-bot/)**
 
 **[FPL Reminder](https://github.com/KristofferM1996/fpl-reminder)** · Power Automate, Power Apps<br>
